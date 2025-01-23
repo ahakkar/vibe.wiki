@@ -57,33 +57,33 @@ Ie. conversational AI: Chatbot responses (e.g., "Explain quantum computing simpl
 ## Capabilities
 
 1. Tiny/Small Models:
-> Good for specific tasks (e.g., intent classification, sentiment analysis).
-> Limited generalization and coherence in text generation.
-> Example: DistilBERT can classify text but struggles to write a paragraph.
+* Good for specific tasks (e.g., intent classification, sentiment analysis).
+* Limited generalization and coherence in text generation.
+*  Example: DistilBERT can classify text but struggles to write a paragraph.
 
 2. Medium Models:
-> Balance between performance and resource usage.
-> Capable of coherent text generation and multi-task learning.
-> Example: LLaMA-7B can write essays, summarize text, and answer questions.
+* Balance between performance and resource usage.
+* Capable of coherent text generation and multi-task learning.
+* Example: LLaMA-7B can write essays, summarize text, and answer questions.
 
 3. Large/Huge Models:
-> Exhibit emergent abilities (e.g., reasoning, few-shot learning).
-> Handle complex tasks (e.g., code debugging, scientific research).
-> Example: GPT-4 can solve math problems, write poetry, and generate code.
+* Exhibit emergent abilities (e.g., reasoning, few-shot learning).
+* Handle complex tasks (e.g., code debugging, scientific research).
+* Example: GPT-4 can solve math problems, write poetry, and generate code.
 
 ## Hardware requirements
 
 1. Tiny/Small:
-> Run on CPUs or low-end GPUs (e.g., Raspberry Pi, RTX 3060).
-> Memory: ~1–4GB RAM.
+* Run on CPUs or low-end GPUs (e.g., Raspberry Pi, RTX 3060).
+* Memory: ~1–4GB RAM.
 
 2. Medium:
-> Require high-end GPUs (e.g., A100, RTX 4090).
-> Memory: ~10–24GB VRAM.
+* Require high-end GPUs (e.g., A100, RTX 4090).
+* Memory: ~10–24GB VRAM.
 
 3. Large/Huge:
-> Need GPU clusters or TPU pods.
-> Memory: ~80GB+ VRAM per GPU.
+* Need GPU clusters or TPU pods.
+* Memory: ~80GB+ VRAM per GPU.
 
 ## Training
 Multiple types of LLM model training:
@@ -94,15 +94,15 @@ Multiple types of LLM model training:
 ### Training costs
 
 1. Tiny/Small:
-> Trainable on a single GPU in hours/days.
-> Cost: 10–100 €.
+* Trainable on a single GPU in hours/days.
+* Cost: 10–100 €.
 
 2. Medium:
-> Trainable on multi-GPU setups in days/weeks.
-> Cost: 1k–10 €.
+* Trainable on multi-GPU setups in days/weeks.
+* Cost: 1k–10 €.
 
 3. Large/Huge:
-> Trainable only on supercomputers over months.
-> Cost: 1M–10M+.
+* Trainable only on supercomputers over months.
+* Cost: 1M–10M+.
 
 # Performance
