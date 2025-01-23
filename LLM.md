@@ -92,3 +92,29 @@ Multiple types of LLM model training:
 * Cost: 1M–10M+.
 
 # Performance
+
+# Quantization
+
+1. Post-Training Quantization (PTQ)
+* Applied after training.
+* Example: Convert a 32-bit model to 8-bit using TensorFlow Lite.
+* Pros: Easy to implement.
+* Cons: Slight accuracy drop.
+
+2. Quantization-Aware Training (QAT):
+* Simulates quantization during training.
+* Example: NVIDIA’s TensorRT.
+* Pros: Better accuracy than PTQ.
+* Cons: Requires retraining.
+
+### Pros
+1. Memory Savings:
+* 32-bit → 8-bit reduces memory by 4x.
+* Example: A 1B-parameter model shrinks from ~4GB to ~1GB.
+
+2. Faster Inference: Integer operations are faster than floating-point.
+3. Edge Deployment: Enables LLMs on low-resource devices (e.g., Raspberry Pi).
+
+### Cons
+1. Accuracy Loss: Quantization can degrade performance, especially for small models.
+2. Hardware Support: Not all hardware supports low-precision math (e.g., 4-bit). 
