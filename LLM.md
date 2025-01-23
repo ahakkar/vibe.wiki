@@ -37,7 +37,7 @@ Ie. conversational AI: Chatbot responses (e.g., "Explain quantum computing simpl
 # Models
 
 ## Model sizes
-
+The model size depends on quantization, and newer models are distilled to be smaller. The data in this rough chart is a very rough estimation, making many assumptions. But it gives an general overview of the situation.
 ![LLM Model size comparison](https://hakkarainen.kuvat.fi/kuvat/2025/temp/vibe/llm_model_size_comparison.png?img=full)
 
 ## Capabilities
