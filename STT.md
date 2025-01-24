@@ -1,11 +1,5 @@
 # Wav2Vec2 trained with Finnish
 
-* Lower WER is better: Aim for models with the lowest DEV and TEST WER.
-* More labeled data helps: Models trained on more hours of labeled data generally perform better.
-* Test WER is critical: It reflects real-world performance, so prioritize this metric when comparing
-
-https://github.com/aalto-speech/colloquial-Finnish-wav2vec2
-
 ## About wav2vec
 
 Wav2Vec2 is a speech model that accepts a float array corresponding to the raw waveform of the speech signal.
@@ -13,7 +7,14 @@ Wav2Vec2 model was trained using connectionist temporal classification (CTC) so 
 
 * Could support audio streams and binary (no need for an on disk .wav file)
 
+## About comparison metrics
+
+* Lower WER is better: Aim for models with the lowest DEV and TEST WER.
+* More labeled data helps: Models trained on more hours of labeled data generally perform better.
+* Test WER is critical: It reflects real-world performance, so prioritize this metric when comparing
+
 ## Links
 
+* Pretrained models by Aalto speech research: https://github.com/aalto-speech/colloquial-Finnish-wav2vec2
 * https://arxiv.org/abs/2006.11477
 * https://huggingface.co/docs/transformers/model_doc/wav2vec2
