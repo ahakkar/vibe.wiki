@@ -6,6 +6,7 @@ Wav2Vec2 is a speech model that accepts a float array corresponding to the raw w
 Wav2Vec2 model was trained using connectionist temporal classification (CTC) so the model output has to be decoded using [Wav2Vec2CTCTokenizer](https://huggingface.co/docs/transformers/v4.48.0/en/model_doc/wav2vec2#transformers.Wav2Vec2CTCTokenizer).
 
 * Could support audio streams and binary (no need for an on disk .wav file)
+* Can be used with Python
 
 ## About comparison metrics
 
