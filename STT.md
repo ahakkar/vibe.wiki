@@ -30,3 +30,8 @@ Works offline.
 
 * Doesn't seem to support Finnish natively
 * No modules with Finnish support available 
+
+## Potential solution
+
+* Train a Finnish module with Kaldi-ASR for Vosk: https://github.com/kaldi-asr/kaldi
+* Could use Mozilla common voice as source material: https://huggingface.co/datasets/mozilla-foundation/common_voice_13_0
