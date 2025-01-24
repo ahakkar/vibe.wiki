@@ -1,4 +1,4 @@
-Here is a list of proposals on how we could meet the customer wishes:
+Here is a list of ideas on how we could meet the customer wishes:
 * self-learning
 * prefer offline
 * low spec edge device
