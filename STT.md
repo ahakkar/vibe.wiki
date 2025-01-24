@@ -55,13 +55,15 @@ Port of OpenAI's Whisper model in C/C++
 
 ## Mem usage
 
->Model	Disk	Mem
->tiny	75 MiB	~273 MB
->base	142 MiB	~388 MB
->small	466 MiB	~852 MB
->medium	1.5 GiB	~2.1 GB
->large	2.9 GiB	~3.9 GB
-
+```
+Model	Disk	Mem
+tiny	75 MiB	~273 MB
+base	142 MiB	~388 MB
+small	466 MiB	~852 MB
+medium	1.5 GiB	~2.1 GB
+large	2.9 GiB	~3.9 GB
+```
 ## Links 
 
-* https://github.com/ggerganov/whisper.cpp
+* Project: https://github.com/ggerganov/whisper.cpp
+* Models: https://huggingface.co/collections/Finnish-NLP/finnish-whisper-speech-recognition-659951014487b430c25a9b6f
