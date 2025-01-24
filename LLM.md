@@ -72,28 +72,42 @@ The model size depends on quantization, and newer models are distilled to be sma
 * Memory: ~80GB+ VRAM per GPU.
 
 ## Training
-Multiple types of LLM model training:
-* Full pre-training (building a model from scratch).
-* Continued pre-training (adding more data to an existing model).
-* Fine-tuning (task-specific adaptation).
 
-### Training costs
+LLMs can undergo different types of training, each with distinct costs and resource requirements:
 
-1. Tiny/Small:
-* Trainable on a single GPU in hours/days.
-* Cost: 10–100 €.
+### Full Pre-training
+- Building a model from scratch on massive datasets (e.g., Common Crawl).
+- Computationally intensive, as it requires training billions of parameters on terabytes of text.
 
-2. Medium:
-* Trainable on multi-GPU setups in days/weeks.
-* Cost: 1k–10 €.
+### Continued Pre-training
+- Extending training on a pre-existing model using additional or domain-specific data.
+- Less costly than full pre-training but still requires significant computational resources.
 
-3. Large/Huge:
-* Trainable only on supercomputers over months.
-* Cost: 1M–10M+.
+### Fine-tuning
+- Adapting a pre-trained model for a specific task (e.g., sentiment analysis, legal document summarization).
+- Requires fewer resources and less time compared to the other two methods.
+
+### Training Costs by Model Size and Training Type
+
+| **Model Size**   | **Training Type**        | **Resources Needed**                                      | **Training Time**        | **Estimated Cost (€)**        |
+|-------------------|--------------------------|-----------------------------------------------------------|---------------------------|--------------------------------|
+| **Tiny/Small**    | Full Pre-training        | Single GPU (e.g., RTX 3090, A100)                         | Hours to days            | €1,000–€5,000                 |
+|                   | Continued Pre-training   | Single GPU                                               | Hours to days            | €500–€2,000                   |
+|                   | Fine-tuning              | Single GPU                                               | Few hours                | €10–€100                      |
+|-------------------|--------------------------|-----------------------------------------------------------|---------------------------|--------------------------------|
+| **Medium**        | Full Pre-training        | Multi-GPU setup (4–8 GPUs, e.g., A100/RTX 4090)           | Weeks                    | €100,000–€500,000             |
+|                   | Continued Pre-training   | Multi-GPU setup                                          | Days to weeks            | €10,000–€50,000               |
+|                   | Fine-tuning              | Single high-end GPU (e.g., A100, RTX 4090)               | Days                     | €1,000–€10,000                |
+|-------------------|--------------------------|-----------------------------------------------------------|---------------------------|--------------------------------|
+| **Large/Huge**    | Full Pre-training        | Supercomputers or large GPU clusters (1,000+ GPUs)        | Months                   | €1M–€10M+                     |
+|                   | Continued Pre-training   | Multi-GPU cluster                                        | Weeks                    | €100,000–€500,000             |
+|                   | Fine-tuning              | Multi-GPU setup (or adapters on smaller clusters)        | Days                     | €10,000–€50,000               |
 
 # Performance
 
 # Quantization
+
+While smaller models are efficient for simpler tasks, optimized versions of larger models (using quantization or other techniques) often provide better performance for most use cases. Compressing larger models enables better generalization and accuracy without needing to train or deploy a separate smaller model.
 
 1. Post-Training Quantization (PTQ)
 * Applied after training.
@@ -116,5 +130,5 @@ Multiple types of LLM model training:
 3. Edge Deployment: Enables LLMs on low-resource devices (e.g., Raspberry Pi).
 
 ### Cons
-1. Accuracy Loss: Quantization can degrade performance, especially for small models.
+1. Accuracy Loss: Quantization can degrade performance, especially for small or already-pruned models.
 2. Hardware Support: Not all hardware supports low-precision math (e.g., 4-bit). 
