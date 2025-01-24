@@ -1,4 +1,8 @@
+Offline solutions should be considered first.
+
 # Wav2Vec2 trained with Finnish
+
+Works offline.
 
 ## About wav2vec
 
@@ -19,3 +23,10 @@ Wav2Vec2 model was trained using connectionist temporal classification (CTC) so 
 * Pretrained models by Aalto speech research: https://github.com/aalto-speech/colloquial-Finnish-wav2vec2
 * https://arxiv.org/abs/2006.11477
 * https://huggingface.co/docs/transformers/model_doc/wav2vec2
+
+# Vosk
+
+Works offline.
+
+* Doesn't seem to support Finnish natively
+* No modules with Finnish support available 
