@@ -32,13 +32,31 @@ Ie. conversational AI: Chatbot responses (e.g., "Explain quantum computing simpl
 
 # Comparison
 
-![Intent classification and text generation comparison](https://hakkarainen.kuvat.fi/kuvat/2025/temp/vibe/use_case_comparison.png?img=full)
+## Task Comparison
+
+| **Task**          | **Intent Classification**                                | **Text Generation**                                  |
+|-------------------|----------------------------------------------------------|------------------------------------------------------|
+| **Input**         | Short text (e.g., user query).                           | Prompt or context (e.g., "Write a poem about...").   |
+| **Output**        | Discrete label (e.g., `booking`).                        | Free-form text (e.g., a paragraph).                  |
+| **Model Size**    | Small models work (e.g., DistilBERT, 60M).               | Larger models often better (e.g., GPT-3.5, 175B).    |
+| **Hardware Needs**| Runs on edge devices (e.g., Raspberry Pi).               | Often requires requires GPUs/cloud for real-time generation.        |
+| **Optimization**  | Quantization, pruning, lightweight frameworks.          | Model distillation, speculative decoding.            |
 
 # Models
 
 ## Model sizes
 The model size depends on quantization, and newer models are distilled to be smaller. The data in this rough chart is a very rough estimation, making many assumptions. But it gives an general overview of the situation.
-![LLM Model size comparison](https://hakkarainen.kuvat.fi/kuvat/2025/temp/vibe/llm_model_size_comparison.png?img=full)
+
+## Model Size Comparison
+
+| **Size Range**   | **Examples**                 | **Parameters**  | **Hardware Requirements**                | **Use Cases**                                           |
+|-------------------|------------------------------|-----------------|------------------------------------------|--------------------------------------------------------|
+| **Tiny (50M–100M)** | DistilBERT, GPT-2 Tiny      | ~50M–100M       | CPU (e.g., Raspberry Pi)                 | Intent classification, lightweight chatbots.           |
+| **Small (100M–1B)** | GPT-2 Small, MobileBERT     | ~100M–1B        | Single GPU (e.g., RTX 3060)              | Text classification, summarization, basic generation.  |
+| **Medium (1B–10B)** | GPT-3 Small, LLaMA-7B       | ~1B–10B         | Multi-GPU (e.g., 2x A100)                | Chatbots, code generation, creative writing.           |
+| **Large (10B–100B)** | GPT-3.5, LLaMA-65B         | ~10B–100B       | GPU clusters (e.g., 8x A100)             | Advanced text generation, reasoning, RAG.              |
+| **Huge (100B+)**    | GPT-4, PaLM-2               | ~100B+          | Supercomputers (e.g., TPU pods)          | Frontier tasks (e.g., scientific research).            |
+
 
 ## Capabilities
 
