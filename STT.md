@@ -28,6 +28,8 @@ Wav2Vec2 model was trained using connectionist temporal classification (CTC) so 
 
 Works offline.
 
+## Blocking problem
+
 * Doesn't seem to support Finnish natively
 * No modules with Finnish support available 
 
