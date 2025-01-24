@@ -2,6 +2,7 @@ Here is a list of ideas on how we could meet the customer wishes:
 * self-learning
 * prefer offline
 * low spec edge device
+* speech-based “discussion”
 
 Generated with Deepseek R1 671B parameter LLM. This is just to throw more ideas around in case people find some of these interesting. I understand anyone can generate the same answers but that still requires a bit more effort than just reading this already existing page.
 
