@@ -35,7 +35,9 @@ Works offline.
 
 ## Potential solution
 
-**Could take weeks/months from an experienced person!**
+**Could take weeks/months?!**
+* Beginner: ~3–6 months (learning Kaldi, debugging, iterations).
+* Experienced: ~1–2 months (with prior Kaldi/ASR experience).
 
 * Train a Finnish module with Kaldi-ASR for Vosk: https://github.com/kaldi-asr/kaldi
 * Could use Mozilla common voice as source material: https://huggingface.co/datasets/mozilla-foundation/common_voice_13_0
