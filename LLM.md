@@ -10,29 +10,29 @@
 * Temperature: Controls randomness in generation (low = deterministic, high = creative).
 * Quantization: Reduces the precision of model weights (e.g., from 32-bit floats to 8-bit integers) to save memory and improve speed, with minimal accuracy loss.
 
-# Intent classification
-Use cases:
+# LLM use cases
+
+## Intent classification
 
 Ie. voice assistants understanding commands ("play jazz music -> music_playback)
 
-## Tools & Frameworks
+### Tools & Frameworks
 
 * Hugging Face Transformers (e.g., BERT, RoBERTa).
 * spaCy (rule-based + ML pipelines).
 
-# Text Generation
-Use cases:
+## Text Generation
 
 Ie. conversational AI: Chatbot responses (e.g., "Explain quantum computing simply").
 
-## Tools & Frameworks
+### Tools & Frameworks
 * OpenAI API, Anthropic Claude.
 * Open-source: Llama 2, Mistral, Falcon, DeepSeek
 * Libraries: LangChain, LlamaIndex.
 
-# Comparison
+## Comparison
 
-## Task Comparison
+### Task Comparison
 
 | **Task**          | **Intent Classification**                                | **Text Generation**                                  |
 |-------------------|----------------------------------------------------------|------------------------------------------------------|
