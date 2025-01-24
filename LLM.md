@@ -105,25 +105,21 @@ LLMs can undergo different types of training, each with distinct costs and resou
 - Adapting a pre-trained model for a specific task (e.g., sentiment analysis, legal document summarization).
 - Requires fewer resources and less time compared to the other two methods.
 
-### Training Costs by Model Size and Training Type
+### Training Costs by Model Size and Training Type (scrollable)
 
-| **Model Size**   | **Training Type**        | **Resources Needed**                     | **Training Time** | **Estimated Cost (€)** |
-|-------------------|--------------------------|------------------------------------------|-------------------|-------------------------|
-| **Tiny/Small**    | Full Pre-training        | Single GPU (e.g., RTX 3090, A100)        | Hours to days      | €1,000–€5,000          |
-|                   | Continued Pre-training   | Single GPU                               | Hours to days      | €500–€2,000            |
-|                   | Fine-tuning              | Single GPU                               | Few hours          | €10–€100               |
-|-------------------|--------------------------|------------------------------------------|-------------------|-------------------------|
-| **Medium**        | Full Pre-training        | Multi-GPU setup (4–8 GPUs, e.g., A100,   | Weeks             | €100,000–€500,000      |
-|                   |                          | RTX 4090)                                |                   |                         |
-|                   | Continued Pre-training   | Multi-GPU setup                          | Days to weeks      | €10,000–€50,000        |
-|                   | Fine-tuning              | Single high-end GPU (e.g., A100,         | Days              | €1,000–€10,000         |
-|                   |                          | RTX 4090)                                |                   |                         |
-|-------------------|--------------------------|------------------------------------------|-------------------|-------------------------|
-| **Large/Huge**    | Full Pre-training        | Supercomputers or large GPU clusters     | Months            | €1M–€10M+              |
-|                   |                          | (1,000+ GPUs)                            |                   |                         |
-|                   | Continued Pre-training   | Multi-GPU cluster                        | Weeks             | €100,000–€500,000      |
-|                   | Fine-tuning              | Multi-GPU setup (or adapters on smaller  | Days              | €10,000–€50,000        |
-|                   |                          | clusters)                                |                   |                         |
+| **Model Size**   | **Training Type**        | **Resources Needed**                                      | **Training Time**        | **Estimated Cost (€)**        |
+|-------------------|--------------------------|-----------------------------------------------------------|---------------------------|--------------------------------|
+| **Tiny/Small**    | Full Pre-training        | Single GPU (e.g., RTX 3090, A100)                         | Hours to days            | €1,000–€5,000                 |
+|                   | Continued Pre-training   | Single GPU                                               | Hours to days            | €500–€2,000                   |
+|                   | Fine-tuning              | Single GPU                                               | Few hours                | €10–€100                      |
+|-------------------|--------------------------|-----------------------------------------------------------|---------------------------|--------------------------------|
+| **Medium**        | Full Pre-training        | Multi-GPU setup (4–8 GPUs, e.g., A100/RTX 4090)           | Weeks                    | €100,000–€500,000             |
+|                   | Continued Pre-training   | Multi-GPU setup                                          | Days to weeks            | €10,000–€50,000               |
+|                   | Fine-tuning              | Single high-end GPU (e.g., A100, RTX 4090)               | Days                     | €1,000–€10,000                |
+|-------------------|--------------------------|-----------------------------------------------------------|---------------------------|--------------------------------|
+| **Large/Huge**    | Full Pre-training        | Supercomputers or large GPU clusters (1,000+ GPUs)        | Months                   | €1M–€10M+                     |
+|                   | Continued Pre-training   | Multi-GPU cluster                                        | Weeks                    | €100,000–€500,000             |
+|                   | Fine-tuning              | Multi-GPU setup (or adapters on smaller clusters)        | Days                     | €10,000–€50,000               |
 
 # Performance
 
