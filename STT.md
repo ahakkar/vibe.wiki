@@ -12,6 +12,12 @@ Wav2Vec2 model was trained using connectionist temporal classification (CTC) so 
 * Could support audio streams and binary (no need for an on disk .wav file)
 * Can be used with Python
 
+## Problem
+
+* Could take significant amount of ram, depending on model used, 1GB+ ? 
+* Could be too heavy to run on raspberry pi, needs research/testing
+-> Quantize model to be smaller and less accurate? ONNX? 
+
 ## Comparison metrics
 
 * Lower WER is better: Aim for models with the lowest DEV and TEST WER.
@@ -23,6 +29,7 @@ Wav2Vec2 model was trained using connectionist temporal classification (CTC) so 
 * Pretrained models by Aalto speech research: https://github.com/aalto-speech/colloquial-Finnish-wav2vec2
 * https://arxiv.org/abs/2006.11477
 * https://huggingface.co/docs/transformers/model_doc/wav2vec2
+* https://onnx.ai
 
 # Vosk
 
@@ -31,7 +38,7 @@ Works offline.
 ## Blocking problem
 
 * Doesn't seem to support Finnish natively
-* No modules with Finnish support available 
+* Apparently no modules with Finnish support available 
 
 ## Potential solution
 
@@ -41,3 +48,20 @@ Works offline.
 
 * Train a Finnish module with Kaldi-ASR for Vosk: https://github.com/kaldi-asr/kaldi
 * Could use Mozilla common voice as source material: https://huggingface.co/datasets/mozilla-foundation/common_voice_13_0
+
+# Whisper.cpp
+
+Port of OpenAI's Whisper model in C/C++
+
+## Mem usage
+
+>Model	Disk	Mem
+>tiny	75 MiB	~273 MB
+>base	142 MiB	~388 MB
+>small	466 MiB	~852 MB
+>medium	1.5 GiB	~2.1 GB
+>large	2.9 GiB	~3.9 GB
+
+## Links 
+
+* https://github.com/ggerganov/whisper.cpp
