@@ -31,7 +31,9 @@ A:
 },
 ````
 
-1. How It Works:
+Deepseek R1 tells about semantic search:
+
+1. How it Works:
 * Encode all predefined questions into embeddings (vectors) using SBERT.
 * Encode the user’s query into an embedding.
 * Use cosine similarity or a nearest-neighbor search (e.g., FAISS) to find the closest-matching predefined question.
