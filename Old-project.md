@@ -10,6 +10,15 @@ https://github.com/COMP-SE-610-620/FiLos
 
 Current impl does not learn or add new Q&A to the database. DB seems to be two JSON files, example of content:
 
+Q:
+```
+{
+    "question": "Kuka voi saada opintotukea?",
+    "answer_id": 0
+},
+```
+
+A:
 ```
 {
    "answer_id": 0,
