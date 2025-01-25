@@ -8,7 +8,7 @@ https://github.com/COMP-SE-610-620/FiLos
 * https://huggingface.co/Finnish-NLP/wav2vec2-large-uralic-voxpopuli-v2-finnish
 * Size 1,3GB
 
-# LLM 
+# Sentence transformers
 
 * SBERT is used: https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
 * SBERT does semantic search to a predefined set of Q&A  https://www.sbert.net/examples/applications/semantic-search/README.html
