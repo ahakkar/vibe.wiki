@@ -28,7 +28,7 @@ A:
 },
 ````
 
-* SBERT https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
+* SBERT is used: https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
 * SBERT does semantic search to a predefined set of Q&A  https://www.sbert.net/examples/applications/semantic-search/README.html
 
 1. How It Works:
