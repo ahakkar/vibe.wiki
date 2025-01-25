@@ -5,7 +5,8 @@ This page serves as a repository for research findings related to developing a l
 ---
 
 ## Existing Work
-- Have similar projects been done by others?
+- Have similar projects been done by others? 
+* https://github.com/Picovoice/picovoice
 - What are the key lessons from existing open-source or commercial voice assistants, particularly those designed for edge devices?
 - How have others approached supporting languages like Finnish, and what challenges have they encountered?
 
