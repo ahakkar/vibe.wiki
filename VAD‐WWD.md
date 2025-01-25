@@ -1,5 +1,6 @@
 # Voice Activity Detection
 [WebRTCVAD](https://github.com/wiseman/py-webrtcvad) for initial voice activity detection.
+
 [SileroVAD](https://github.com/snakers4/silero-vad) for more accurate verification.
 
 # Wake Word Detection
