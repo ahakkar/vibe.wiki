@@ -1,17 +1,16 @@
-A bit of a TL;DR for that
+A bit of a TL;DR for the old project
 
 https://github.com/COMP-SE-610-620/FiLos
 
-Does not learn or add new Q&A to the database
-
-* STT: Wav2Vec2 with a Finnish model
-* LLM: SBERT https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
-* TTS: https://huggingface.co/facebook/mms-tts-fin
-
 # STT
+
+* Wav2Vec2 with a Finnish model
 
 # LLM 
 
+Current impl does not learn or add new Q&A to the database
+
+* SBERT https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
 * SBERT does semantic search to a predefined set of Q&A  https://www.sbert.net/examples/applications/semantic-search/README.html
 
 1. How It Works:
@@ -29,3 +28,7 @@ Does not learn or add new Q&A to the database
 * Doesn’t explicitly classify intent; it retrieves answers based on similarity.
 
 # TTS
+
+This model is part of Facebook's [Massively Multilingual Speech](https://arxiv.org/abs/2305.13516) project, aiming to provide speech technology across a diverse range of languages. You can find more details about the supported languages and their ISO 639-3 codes in the [MMS Language Coverage Overview](https://dl.fbaipublicfiles.com/mms/misc/language_coverage_mms.html), and see all MMS-TTS checkpoints on the Hugging Face Hub: [facebook/mms-tts](https://huggingface.co/models?sort=trending&search=facebook%2Fmms-tts).
+
+* https://huggingface.co/facebook/mms-tts-fin
