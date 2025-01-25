@@ -4,7 +4,9 @@ https://github.com/COMP-SE-610-620/FiLos
 
 # STT
 
-* Wav2Vec2 with a Finnish model
+* Wav2Vec2 with a Finnish model: Finnish-NLP/wav2vec2-large-uralic-voxpopuli-v2-finnish
+* https://huggingface.co/Finnish-NLP/wav2vec2-large-uralic-voxpopuli-v2-finnish
+* Size 1,3GB
 
 # LLM 
 
