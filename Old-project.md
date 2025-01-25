@@ -10,6 +10,9 @@ https://github.com/COMP-SE-610-620/FiLos
 
 # LLM 
 
+* SBERT is used: https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
+* SBERT does semantic search to a predefined set of Q&A  https://www.sbert.net/examples/applications/semantic-search/README.html
+
 Current impl does not learn or add new Q&A to the database. DB seems to be two JSON files, example of content:
 
 Q:
@@ -27,9 +30,6 @@ A:
    "answer": "Voit saada opintotukea opintoihisi peruskoulun jälkeen. Opintotukea voidaan myöntää myös aikuisten perusopetukseen. Voit saada opintotukea, jos opiskelet päätoimisesti ja opintojen kokonaiskesto on vähintään 2 kuukautta, edistyt opinnoissasi riittävästi, sekä tarvitset taloudellista tukea. Voit saada opintotukea myös ulkomailla opiskeluun, jos opinnot vastaavat opintotukeen oikeuttavia opintoja Suomessa tai ne sisältyvät Suomessa suoritettaviin opintoihin."
 },
 ````
-
-* SBERT is used: https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
-* SBERT does semantic search to a predefined set of Q&A  https://www.sbert.net/examples/applications/semantic-search/README.html
 
 1. How It Works:
 * Encode all predefined questions into embeddings (vectors) using SBERT.
