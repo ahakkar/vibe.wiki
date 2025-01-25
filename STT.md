@@ -72,14 +72,17 @@ large	2.9 GiB	~3.9 GB
 
 # Faster-whisper
 
-## Links
-
 * https://github.com/SYSTRAN/faster-whisper
 * https://www.youtube.com/watch?v=Mfbei9I8qQc
 * https://www.youtube.com/watch?v=3yLFWpKKbe8
 
 # WhisperLive
 
-## Links
-
 * https://github.com/collabora/WhisperLive
+
+# Rhino
+
+* STT with built in intent detection
+* No Finnish support, but could implement one with big stack of money
+
+https://github.com/Picovoice/rhino
