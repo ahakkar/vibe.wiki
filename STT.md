@@ -67,3 +67,19 @@ large	2.9 GiB	~3.9 GB
 
 * Project: https://github.com/ggerganov/whisper.cpp
 * Models: https://huggingface.co/collections/Finnish-NLP/finnish-whisper-speech-recognition-659951014487b430c25a9b6f
+
+* https://github.com/ggerganov/whisper.cpp/discussions/166
+
+# Faster-whisper
+
+## Links
+
+* https://github.com/SYSTRAN/faster-whisper
+* https://www.youtube.com/watch?v=Mfbei9I8qQc
+* https://www.youtube.com/watch?v=3yLFWpKKbe8
+
+# WhisperLive
+
+## Links
+
+* https://github.com/collabora/WhisperLive
