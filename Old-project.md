@@ -12,9 +12,9 @@ Current impl does not learn or add new Q&A to the database. DB seems to be two J
 
 ```
 {
-        "answer_id": 0,
-        "answer": "Voit saada opintotukea opintoihisi peruskoulun jälkeen. Opintotukea voidaan myöntää myös aikuisten perusopetukseen. Voit saada opintotukea, jos opiskelet päätoimisesti ja opintojen kokonaiskesto on vähintään 2 kuukautta, edistyt opinnoissasi riittävästi, sekä tarvitset taloudellista tukea. Voit saada opintotukea myös ulkomailla opiskeluun, jos opinnot vastaavat opintotukeen oikeuttavia opintoja Suomessa tai ne sisältyvät Suomessa suoritettaviin opintoihin."
-    },
+   "answer_id": 0,
+   "answer": "Voit saada opintotukea opintoihisi peruskoulun jälkeen. Opintotukea voidaan myöntää myös aikuisten perusopetukseen. Voit saada opintotukea, jos opiskelet päätoimisesti ja opintojen kokonaiskesto on vähintään 2 kuukautta, edistyt opinnoissasi riittävästi, sekä tarvitset taloudellista tukea. Voit saada opintotukea myös ulkomailla opiskeluun, jos opinnot vastaavat opintotukeen oikeuttavia opintoja Suomessa tai ne sisältyvät Suomessa suoritettaviin opintoihin."
+},
 ````
 
 * SBERT https://huggingface.co/TurkuNLP/sbert-cased-finnish-paraphrase 
