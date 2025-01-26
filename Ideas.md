@@ -107,3 +107,7 @@ Generated with Deepseek R1 671B parameter LLM. This is just to throw more ideas 
 
 3. Cons:
 * Limited to predefined skills without heavy customization.
+
+#Optimizing performance with C++
+* Using whisper.cpp ?
+* Running some operations with C++ inside python programs using pybind https://github.com/pybind/pybind11
