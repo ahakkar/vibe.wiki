@@ -1,7 +1,9 @@
 # Piper
 
--Supports Finnish 
+-Supports Finnish
+
 -Claims to be optimized for Raspberry Pi 4
+
 -Finnish voice sounds decent but not perfect
 
 * https://github.com/rhasspy/piper
