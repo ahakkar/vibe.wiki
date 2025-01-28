@@ -1,0 +1,1 @@
+* https://www.browserstack.com/guide/tdd-vs-bdd-vs-atdd
