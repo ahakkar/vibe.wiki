@@ -1,6 +1,6 @@
 # Research Questions for Local Voice Assistant Development
 
-This page serves as a repository for research findings related to developing a local voice assistant with TTS, STT, and an LLM that runs on a Raspberry Pi 5, supports Finnish, and is capable of learning. Feel free to use these questions as a framework to document and organize knowledge.
+This page serves as a repository for research findings related to developing a local voice assistant with TTS, STT, and an LLM that runs on edge hardware, supports Finnish, and is capable of learning. Feel free to use these questions as a framework to document and organize knowledge.
 
 ---
 
@@ -30,6 +30,7 @@ This page serves as a repository for research findings related to developing a l
   - What alternatives exist for improving accent recognition without extensive fine-tuning?
 - How can learning and adaptation be implemented efficiently on an edge device like a Raspberry Pi?
 - How can the learning capability of the system be evaluated over time?
+- Is it possible to limit a LLM to a small set of domain-specific data?
 
 ---
 
