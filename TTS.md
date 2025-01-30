@@ -18,7 +18,7 @@ This model is part of Facebook's [Massively Multilingual Speech](https://arxiv.o
 
 # Streaming speed
 
-Deepseek R1 generated answer:
+Deepseek R1 generated answer, while prompting what output speed is required from an LLM for realtime TTS:
 
 ![token input requirement for realtime TTS streaming](https://hakkarainen.kuvat.fi/kuvat/2025/temp/vibe/tts_speed.png?img=full)
 
