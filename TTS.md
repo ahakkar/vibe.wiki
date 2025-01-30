@@ -1,12 +1,9 @@
 # Piper
 
--Supports Finnish
-
--Claims to be optimized for Raspberry Pi 4
-
--Finnish voice sounds decent but not perfect
-
-* https://github.com/rhasspy/piper
+* Supports Finnish
+* Claims to be optimized for Raspberry Pi 4
+* Finnish voice sounds decent but not perfect
+* Link: https://github.com/rhasspy/piper
 
 # MMS Finnish TTS
 
