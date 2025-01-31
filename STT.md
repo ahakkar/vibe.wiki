@@ -8,7 +8,7 @@ In the application context of feeding the STT result to a LLM, the punctuation, 
 
 The results are far from conclusive and should be critically examined, especially the hardware usage as that was not isolated to the model usage and there could be also be inaccuracy from the used methods. Nevertheless, the results can serve to highlight the difference in inference time and translation accuracy between different models. **The whisper.cpp with the tiny Finnish model was the fastest, but Wav2Vec2 was not far behind and provided better translation accuracy in the Finnish context.**
 
-_If you want in-depth analysis of the results, use a LLM__._
+_If you want in-depth analysis of the results, use a LLM._
 
 Further benchmarking and script refining could be done to test the impact of:
    - ONNX models
