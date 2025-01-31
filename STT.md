@@ -17,8 +17,6 @@ Further benchmarking and script refining could be done to test the impact of:
    - better ways of measuring hardware usage
 
 
-https://www.openslr.org/12
-
 https://www.kielipankki.fi/corpora/fi-parliament-asr/
 
 # Wav2Vec2 trained with Finnish
