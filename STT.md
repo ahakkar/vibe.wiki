@@ -12,6 +12,7 @@ _If you want in-depth analysis of the results, use a LLM._
 
 Further benchmarking and script refining could be done to test the impact of:
    - ONNX models
+   - model quantization
    - more efficient ways of running models than pipeline
    - better measure hardware usage
 
