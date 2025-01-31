@@ -14,7 +14,7 @@ Further benchmarking and script refining could be done to test the impact of:
    - ONNX models
    - model quantization
    - more efficient ways of running models than pipeline
-   - better measure hardware usage
+   - better ways of measuring hardware usage
 
 
 https://www.openslr.org/12
