@@ -1,5 +1,22 @@
 Offline solutions should be considered first.
 
+# [Benchmarking results](https://github.com/ahakkar/vibe/tree/main/doc/benchmark_results)
+
+To gain a better understanding of the performance of different STT options in the application context, benchmarking was conducted on transcription accuracy and resource usage. This was done by running different models on 18 audio files from the Aalto Finnish Parliament ASR Corpus and comparing them to a ground truth text. The speakers were 50/50 women and men. The benchmarking was performed on a mid-end gaming PC.
+
+In the application context of feeding the STT result to a LLM, the punctuation, capitalization and sentence structure are not important; only the correctness of the transcribed words. Because of this, metrics like WER and CER that measure the accuracy of the system by comparing the recognized output to a reference (ground truth) text by absolute similarity were found to be problematic, since they are thrown off by differences in capitalization, spacing and punctuation. Because of this, a normalization was applied for both the resulting transcripts and ground truth text. The BLEU metric was also added to better assess the sentence as a whole and put less emphasis on small differences.
+
+The results are far from conclusive and should be critically examined, especially the hardware usage as that was not isolated to the model usage and there could be also be inaccuracy from the used methods. Nevertheless, the results can serve to highlight the difference in inference time and translation accuracy between different models. **The whisper.cpp with the tiny Finnish model was the fastest, but Wav2Vec2 was not far behind and provided better translation accuracy in the Finnish context.**
+
+Further benchmarking and script refining could be done to test the impact of:
+   - ONNX models
+   - more efficient ways of running models than pipeline
+   - better measure hardware usage
+
+
+https://www.openslr.org/12
+https://www.kielipankki.fi/corpora/fi-parliament-asr/
+
 # Wav2Vec2 trained with Finnish
 
 Works offline.
