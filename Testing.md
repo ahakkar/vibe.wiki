@@ -5,6 +5,8 @@ Robot Framework is also an open-source automation for testing automation and rob
 
 ## Installation
 * pip install robotframework
+* pip install robotframework-seleniumlibrary
+* pip install robotframework-requests
 * robot --version
 
 ![image](https://github.com/user-attachments/assets/e5ed9933-6fe3-4b82-84f9-77fa891aebc2)
