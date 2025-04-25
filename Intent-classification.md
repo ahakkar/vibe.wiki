@@ -15,20 +15,20 @@ The sentence syntax has some specialities:
  - Words in curly brackets {} are either wildcards (anything) or matched with a list of options
 
 For getting the news the sentence structure is:
-"(kerro | lue) [(lisää | uutinen | uutiset)] [aiheesta] {aihe}"
+ - "(kerro | lue) [(lisää | uutinen | uutiset)] [aiheesta] {aihe}"
 where aihe is pääuutiset, kotimaa, ulkomaat, talous or urheilu.
 With an unknown {aihe} it will return instructions instead of the news.
 
 For getting the current weather in the default location (Tampere)
-"millainen sää on [nyt]"
+ - "millainen sää on [nyt]"
 
 For getting the current weather in the input location {sijainti}
-"millainen sää on nyt [paikassa] {sijainti}"
+ - "millainen sää on nyt [paikassa] {sijainti}"
 
 For getting a weather forecast in the default location (Tampere)
-"millainen sää on {aika}"
+ - "millainen sää on {aika}"
 where {aika} is tänään, huomenna, ylihuomenna or tällä viikolla
 
 For getting a weather forecast in the input location {sijainti}
-"millainen sää on {aika} [paikassa] {sijainti}"
+ - "millainen sää on {aika} [paikassa] {sijainti}"
 where {aika} is tänään, huomenna, ylihuomenna or tällä viikolla
