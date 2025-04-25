@@ -16,6 +16,7 @@ The sentence syntax has some specialities:
 
 For getting the news the sentence structure is:
  - "(kerro | lue) [(lisää | uutinen | uutiset)] [aiheesta] {aihe}"
+
 where aihe is pääuutiset, kotimaa, ulkomaat, talous or urheilu.
 With an unknown {aihe} it will return instructions instead of the news.
 
@@ -27,8 +28,10 @@ For getting the current weather in the input location {sijainti}
 
 For getting a weather forecast in the default location (Tampere)
  - "millainen sää on {aika}"
+
 where {aika} is tänään, huomenna, ylihuomenna or tällä viikolla
 
 For getting a weather forecast in the input location {sijainti}
  - "millainen sää on {aika} [paikassa] {sijainti}"
+
 where {aika} is tänään, huomenna, ylihuomenna or tällä viikolla
