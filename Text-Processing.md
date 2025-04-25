@@ -16,6 +16,8 @@ https://voikko.puimula.org/
 
 # FinnWordNet
 
+FinnWordNet usage was omitted due to time constraints.
+
 FinnWordNet is a lexical database for Finnish.
 
 It can be used to find synonyms for words (works best when first taking baseform with Voikko).
